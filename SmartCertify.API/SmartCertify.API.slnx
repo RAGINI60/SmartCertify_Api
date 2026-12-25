@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../SmartCertify.Application/SmartCertify.Application.csproj" />
+  <Project Path="../SmartCertify.Domain/SmartCertify.Domain.csproj" />
+  <Project Path="../SmartCertify.Infrastructure/SmartCertify.Infrastructure.csproj" />
+  <Project Path="SmartCertify.API.csproj" />
+</Solution>
